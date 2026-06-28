@@ -213,7 +213,7 @@ export default function GallerySection() {
             maxWidth: '1200px',
           }}
         >
-          {PHOTOS.map((src, i) => {
+          {PHOTOS.map((src: string, i: number) => {
             const pos = PHOTO_POSITIONS[i];
             return (
               <div
